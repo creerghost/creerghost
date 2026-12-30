@@ -53,7 +53,6 @@
 ![Gemini / Antigravity](https://img.shields.io/badge/Gemini_/_Antigravity-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![T3 Code](https://img.shields.io/badge/T3_Code-18181B?style=flat-square)
 ![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square&logo=gnubash&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
 ### Product, Mobile & Backend *(hands-on & agent-orchestrated)*
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -79,7 +78,7 @@
 Working on a production mobile product through a structured, multi-agent development workflow. What I gained:
 - **Multi-agent engineering & orchestration:** breaking stakeholder requirements into specs, parallel git-worktree lanes, PR reviews, and automated verification gates across Claude Code, Codex, and Gemini/Antigravity.
 - **Cross-platform mobile & cloud exposure:** working across Flutter/Dart (Clean Architecture + BLoC), Firebase/Firestore & Cloud Functions, and Android/iOS CI/CD & release pipelines.
-- **Hardware, 3D & real-device QA:** validating Bluetooth/IMU sensor interactions, AR/geolocation flows, 3D asset pipelines (Blender / MCP tooling), and automated phone & emulator testing.
+- **Hardware, 3D & real-device QA:** validating Bluetooth/IMU sensor interactions, AR/geolocation flows, Blender 3D asset pipelines, and automated phone & emulator testing.
 
 ---
 
