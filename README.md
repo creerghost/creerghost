@@ -54,7 +54,7 @@
 ![T3 Code](https://img.shields.io/badge/T3_Code-18181B?style=flat-square)
 ![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square&logo=gnubash&logoColor=white)
 
-### Product, Mobile & Backend *(hands-on & agent-orchestrated)*
+### Product, Mobile & Backend
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
